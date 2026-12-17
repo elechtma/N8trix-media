@@ -612,6 +612,38 @@
       "bytes": 116039,
       "path": "39903d921fa81aea1e7f3eca412d3033db6aa8fbf2d71d0adf83ca018c1471b6.gif"
     },
+    "file/cat.gif": {
+      "bytes": 71568,
+      "path": "66513aecc9cb7fbc9ff37c6057f8d75bead0e363609264f06c78bc6236e1ec92.gif"
+    },
+    "file/coastline_sprint.gif": {
+      "bytes": 187409,
+      "path": "d0c8a76ac05d0d39041b1995bbecf87568a2d1810c370305559a69c6d392cdc4.gif"
+    },
+    "file/coffee_fall.gif": {
+      "bytes": 44962,
+      "path": "cc24aab88032762be24a2b3069c64d05ff4c6ecb2ab53a0a7592e16b1c05774f.gif"
+    },
+    "file/coffee_spring.gif": {
+      "bytes": 64890,
+      "path": "7cebb6c01284bff7a14754977640df6be6e4ff518f694aea7b2d1921323bae03.gif"
+    },
+    "file/coffee_summer.gif": {
+      "bytes": 113172,
+      "path": "58953d2b9e2bab4e0f1b2e78dd69a2534324a4077f88e04a393dd606429ab6ea.gif"
+    },
+    "file/drinking_coffee_in_rain.gif": {
+      "bytes": 52299,
+      "path": "1d7486759c27553bf136c4740c60e9aa24034244f09d412b24f2b6a65f1f169a.gif"
+    },
+    "file/duck.gif": {
+      "bytes": 92666,
+      "path": "336e44b76e5be569b50c3ac367fde5c61df87ddc94cd39dd29ec4f501a6a3144.gif"
+    },
+    "file/ghost.gif": {
+      "bytes": 132552,
+      "path": "2a3dab9f0858eefe77afb9b9c0238082b8e7de5971ca19726835646d6ce80bd9.gif"
+    },
     "file/holiday_pesach_frogs.gif": {
       "bytes": 47721,
       "path": "e8a7ded041e52f90ed6d1b1bd473433a5120b239910f856ba2119472e5d3bb6e.gif"
@@ -660,9 +692,21 @@
       "bytes": 12382,
       "path": "08c5d554599a59536d0458be878b9a7a7ab72c2754b446e7a87e8323248e1602.gif"
     },
+    "file/niagara_night.gif": {
+      "bytes": 247838,
+      "path": "260f2ad97f744c9a000141d4925c1838542a6610ed9904e9ca71ec91b37e9af5.gif"
+    },
+    "file/night.gif": {
+      "bytes": 104184,
+      "path": "31f875ed4803db97cb1a23252be0e84812a6cf6b6a1b35c75b9df17374926dee.gif"
+    },
     "file/special_family_day.gif": {
       "bytes": 126494,
       "path": "b903442ce256aaf489a72a3a6e19d2f28c0c035e3aaa14dcebec11c7c6810389.gif"
+    },
+    "file/waterfall.gif": {
+      "bytes": 236697,
+      "path": "9527b84c3060511303aa87bab01c28dc2f3180b5efd1be199cc1e308050cfe75.gif"
     }
   },
   "schema": 1
