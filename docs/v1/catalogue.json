@@ -1,5 +1,17 @@
 {
   "items": {
+    "character/archer": {
+      "bytes": 2638,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "84c1085e9bf94bd3dc6771e38680a9ea58cf8b38510ea2fe170b327abd33bffa.webp"
+    },
+    "character/beaver": {
+      "bytes": 2572,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "82a0d9c7d2d1a9ae6304ff456a0f7199ea6dd34e09c937f83efc9b0c8ac84242.webp"
+    },
     "character/bike": {
       "bytes": 2150,
       "frameMs": 132,
@@ -126,6 +138,12 @@
       "frames": 60,
       "path": "9a3f9254f84f3c5e104c54b906173b20194ec62f34fa7f1752f76118721bbd0e.webp"
     },
+    "character/ember": {
+      "bytes": 2060,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "e438374417972e89f905d9ad0e62293c7bcf10f09565076595076aac1999ef22.webp"
+    },
     "character/family-bears": {
       "bytes": 3598,
       "frameMs": 132,
@@ -155,6 +173,12 @@
       "frameMs": 132,
       "frames": 60,
       "path": "b7f716e479ac20993c71257e78de5b505ff16ca28e92e80ac79be7ba6e0a1a29.webp"
+    },
+    "character/floatplane": {
+      "bytes": 1898,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "7da6dd7ff77483faea4a100059d99ae311f86e7bdb29454ff0d946a3878cf533.webp"
     },
     "character/flower": {
       "bytes": 428,
@@ -258,11 +282,29 @@
       "frames": 60,
       "path": "0fb2f8bbed735fe1186f77ba23d567c47e306b4ea126bab4034a1ddb09cde73e.webp"
     },
+    "character/lag-wagon": {
+      "bytes": 2966,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "471f03674654005485766ea866c9e4c30473122d70ec651de16798243120496b.webp"
+    },
     "character/latkes": {
       "bytes": 858,
       "frameMs": 132,
       "frames": 60,
       "path": "c4d6c3af11b7488b471a9131e2c32675417ef04f315d90f282e9e466efb1a944.webp"
+    },
+    "character/loon": {
+      "bytes": 2686,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "b3584e4cd6df503380f4a832db6b449ed97764c9fb5e780601bf18a0013323d0.webp"
+    },
+    "character/maple": {
+      "bytes": 1388,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "7f4183355f5d71070dda50b44ddb164e4cbbbe3918b61a39b81f7dea8633e2e3.webp"
     },
     "character/marvin": {
       "bytes": 2202,
@@ -294,6 +336,12 @@
       "frames": 60,
       "path": "90877a4938ebeb241b2c6c99ddd82914cbb8ae43f3653c4d670c4daaead5bd8f.webp"
     },
+    "character/mountie": {
+      "bytes": 2448,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "17ce8c05ddd435f5fa33209c265ce04b7a96ffef1f86af6607a1199bb6a1a092.webp"
+    },
     "character/new-year-hat": {
       "bytes": 954,
       "frameMs": 132,
@@ -317,6 +365,12 @@
       "frameMs": 132,
       "frames": 60,
       "path": "73aacdab2bc7c8dd646d1afbdbdc3808bb2ae82e0c3e70f3d554c45476cdf8b1.webp"
+    },
+    "character/parade": {
+      "bytes": 4160,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "ff7448cca0ae34f9eac0f63bf7658aa88577bc5cd64f8254cc469bf6241a154c.webp"
     },
     "character/passover-basket": {
       "bytes": 6752,
@@ -654,6 +708,10 @@
       "bytes": 132552,
       "path": "2a3dab9f0858eefe77afb9b9c0238082b8e7de5971ca19726835646d6ce80bd9.gif"
     },
+    "file/holiday_lag_baomer.gif": {
+      "bytes": 149617,
+      "path": "b757844a14ea94369608b1e6e7eb2fdb50679313df1484bcb69385a0b7318309.gif"
+    },
     "file/holiday_pesach_frogs.gif": {
       "bytes": 47721,
       "path": "e8a7ded041e52f90ed6d1b1bd473433a5120b239910f856ba2119472e5d3bb6e.gif"
@@ -718,9 +776,21 @@
       "bytes": 49995,
       "path": "c6715db9b3275680acf087315ff064b4bf83f2d78f81990a32ebb9be52d5c7e1.gif"
     },
+    "file/special_canada_day.gif": {
+      "bytes": 56897,
+      "path": "eef8bc206df428e02f0775b959638beb732192431c90ea8c78fee509ba2ddd17.gif"
+    },
     "file/special_family_day.gif": {
       "bytes": 126494,
       "path": "b903442ce256aaf489a72a3a6e19d2f28c0c035e3aaa14dcebec11c7c6810389.gif"
+    },
+    "file/special_maple_mischief.gif": {
+      "bytes": 50922,
+      "path": "2ac3e8782bafae0f38898b7571056b84c227cf82f187c0e07f956e8d9e35feee.gif"
+    },
+    "file/special_the_one_timer.gif": {
+      "bytes": 55740,
+      "path": "adac62c15d9c004946de033a4edba225b001d08e8a1c5d431dac072c639ceff2.gif"
     },
     "file/waterfall.gif": {
       "bytes": 236697,
