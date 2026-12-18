@@ -246,6 +246,12 @@
       "frames": 60,
       "path": "b581dc53094081540db57e48854a9246f67bf532a7b1a5a2ea5e590230f21f9c.webp"
     },
+    "character/hockey": {
+      "bytes": 3022,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "4ddd736765fae290f10c171d22c918001bb1712a3c076ad1f183df5e76c3075b.webp"
+    },
     "character/kiddush": {
       "bytes": 706,
       "frameMs": 132,
@@ -612,6 +618,10 @@
       "bytes": 116039,
       "path": "39903d921fa81aea1e7f3eca412d3033db6aa8fbf2d71d0adf83ca018c1471b6.gif"
     },
+    "file/bubble_trouble.gif": {
+      "bytes": 71163,
+      "path": "f0b46366dc6795e0852da143f082432f4fa9a31c08c5ce89f34f298c0a4a04b9.gif"
+    },
     "file/cat.gif": {
       "bytes": 71568,
       "path": "66513aecc9cb7fbc9ff37c6057f8d75bead0e363609264f06c78bc6236e1ec92.gif"
@@ -699,6 +709,14 @@
     "file/night.gif": {
       "bytes": 104184,
       "path": "31f875ed4803db97cb1a23252be0e84812a6cf6b6a1b35c75b9df17374926dee.gif"
+    },
+    "file/nova_patrol.gif": {
+      "bytes": 90842,
+      "path": "159e5cf89742379a3afb78e9b7724e92ae7abc84917e5ca80909386041fc1d0e.gif"
+    },
+    "file/palm_boulevard.gif": {
+      "bytes": 49995,
+      "path": "c6715db9b3275680acf087315ff064b4bf83f2d78f81990a32ebb9be52d5c7e1.gif"
     },
     "file/special_family_day.gif": {
       "bytes": 126494,
