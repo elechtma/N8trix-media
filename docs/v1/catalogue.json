@@ -6,6 +6,12 @@
       "frames": 60,
       "path": "84c1085e9bf94bd3dc6771e38680a9ea58cf8b38510ea2fe170b327abd33bffa.webp"
     },
+    "character/bakery": {
+      "bytes": 2352,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "053886c039932ef81fe7770112ee3c9e732e085d55cf67ffdee48881217f5b37.webp"
+    },
     "character/beaver": {
       "bytes": 2572,
       "frameMs": 132,
@@ -138,6 +144,12 @@
       "frames": 60,
       "path": "9a3f9254f84f3c5e104c54b906173b20194ec62f34fa7f1752f76118721bbd0e.webp"
     },
+    "character/eicha": {
+      "bytes": 1570,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "e3a07b5b36bbc4a76d7a8fd73e9b570011a856c27f9eb2b7655b95828487cff1.webp"
+    },
     "character/ember": {
       "bytes": 2060,
       "frameMs": 132,
@@ -168,11 +180,23 @@
       "frames": 60,
       "path": "fb43d2fe9f2f271af655620b8301e149b0f3bb9b153a318930ec8fc1f5d0509f.webp"
     },
+    "character/fiddler": {
+      "bytes": 2618,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "defaad16403b43ed60aeeb2208ef2de8ad2a1a4c29764bb1cad5a93dccd58fed.webp"
+    },
     "character/firefly": {
       "bytes": 230,
       "frameMs": 132,
       "frames": 60,
       "path": "b7f716e479ac20993c71257e78de5b505ff16ca28e92e80ac79be7ba6e0a1a29.webp"
+    },
+    "character/first-grain": {
+      "bytes": 2216,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "88099dd296f9bca98f3e3ae234ae722aa339d525f2579e8d79f59adf0bb0f6dc.webp"
     },
     "character/floatplane": {
       "bytes": 1898,
@@ -216,6 +240,18 @@
       "frames": 60,
       "path": "de439421ea6ab91ca38d17549fddc9d566095a1845e1228d919e54220dac835e.webp"
     },
+    "character/forklift": {
+      "bytes": 1980,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "31ea843ce3435f594fef3bd133e74848fd5065a64a5cbeebc5d6a1b856ed45de.webp"
+    },
+    "character/four-species": {
+      "bytes": 1694,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "2a08469c62bc7b86de2347f534022b256630f69a3de0fc8d2118297b203ff3e0.webp"
+    },
     "character/frog": {
       "bytes": 1388,
       "frameMs": 132,
@@ -246,6 +282,12 @@
       "frames": 60,
       "path": "229249f2dd642df241abe06a3574190dc1ba3c7a26b23c40f91f8a71015c2da7.webp"
     },
+    "character/hakafot": {
+      "bytes": 2910,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "96d47b615670819cea58dcf510fe6931e0040a5ca262772fda9db5b995eaaa8d.webp"
+    },
     "character/hamantaschen": {
       "bytes": 2056,
       "frameMs": 132,
@@ -269,6 +311,12 @@
       "frameMs": 132,
       "frames": 60,
       "path": "b581dc53094081540db57e48854a9246f67bf532a7b1a5a2ea5e590230f21f9c.webp"
+    },
+    "character/harvest": {
+      "bytes": 1548,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "a0657d046235d739a5554c314b14c2804370e0978ff31f27951d725de939a16c.webp"
     },
     "character/hockey": {
       "bytes": 3022,
@@ -342,6 +390,12 @@
       "frames": 60,
       "path": "17ce8c05ddd435f5fa33209c265ce04b7a96ffef1f86af6607a1199bb6a1a092.webp"
     },
+    "character/neilah": {
+      "bytes": 1486,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "bb3c99c11e04389964dab7bd4db45aafa6615247a0c5751cbb6d73bb40a940b0.webp"
+    },
     "character/new-year-hat": {
       "bytes": 954,
       "frameMs": 132,
@@ -365,6 +419,12 @@
       "frameMs": 132,
       "frames": 60,
       "path": "73aacdab2bc7c8dd646d1afbdbdc3808bb2ae82e0c3e70f3d554c45476cdf8b1.webp"
+    },
+    "character/paper-chains": {
+      "bytes": 2686,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "8f1e19590369fabdbaaf6d4ab79d043df6d3bee54ad18e005d2880ac63ea2de6.webp"
     },
     "character/parade": {
       "bytes": 4160,
@@ -504,11 +564,41 @@
       "frames": 60,
       "path": "3e21bba2bdb91328123d5f18d56f5f070b3fdf840e68c154601b25459b608eaf.webp"
     },
+    "character/rain-cloud": {
+      "bytes": 1820,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "be4d31ff61d8612e7ed78e0b92e991567bab587e51539b93b7d0574da3d5235c.webp"
+    },
+    "character/red-boots": {
+      "bytes": 1792,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "1b90021bfee2d8528aab6027eaabfba06ba478f25171d1cadfa974cb1a9a4e3e.webp"
+    },
     "character/rex": {
       "bytes": 1856,
       "frameMs": 132,
       "frames": 60,
       "path": "ee54713220ef84c3dc2273775802cbb84252e2cc2e71f7b8038d754c3e9729aa.webp"
+    },
+    "character/rh-bee": {
+      "bytes": 2162,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "4c7f63dc5f57b6ba68e94fe250e252da98e1d8b65409ceef99c3668d212aa05b.webp"
+    },
+    "character/rh-shofar": {
+      "bytes": 1480,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "1ec9490900f49ceb4f07bbf3844586b725291ee62e5f1b0ff8cd3804ba3e252d.webp"
+    },
+    "character/rivet": {
+      "bytes": 1600,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "69c29078ef2a8445a5e39a26a979fa5b1c0cb45a6baf81d65bae4bb61254a669.webp"
     },
     "character/robot": {
       "bytes": 1254,
@@ -527,6 +617,24 @@
       "frameMs": 132,
       "frames": 60,
       "path": "1ed3055c424e9af534fdb79eb467f7f7a00ac34acfe153722a9607858e7b9de4.webp"
+    },
+    "character/rosebud": {
+      "bytes": 1410,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "e5164d68abc03e56c6a2f95bb639eca945c4e3e4137a6b45ca19b080a17dfe29.webp"
+    },
+    "character/roshhashanah-main": {
+      "bytes": 1574,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "57a1b0b54c70eb33aaa3843886415397339973f9a3d03ae1fda198cc71deb6e8.webp"
+    },
+    "character/round-challah": {
+      "bytes": 1842,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "9c3f56c2e773b4ca38f99660f404b26edc3ee811e3059b35142ae0d2d69cd7f2.webp"
     },
     "character/shabbat-main": {
       "bytes": 488,
@@ -570,11 +678,29 @@
       "frames": 60,
       "path": "3087451ceafd6ba94f56998aad24ed635b1f274735340c75b49bc3956c743ba4.webp"
     },
+    "character/shemini-main": {
+      "bytes": 1556,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "df63b3945b20f9de0ac3d1cf8ca25cb8f9fbf1e7eca356a364f7a0ef2ac7eab8.webp"
+    },
     "character/siddur": {
       "bytes": 1186,
       "frameMs": 132,
       "frames": 60,
       "path": "12f5dd6b2db4e841d8918ab304ac9389d620f8a8af9577d2490a4fa00afa6628.webp"
+    },
+    "character/silent-lyre": {
+      "bytes": 2654,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "fab872dee0f8896d081ff73cee46c8642de14f12665001bef68346e6310f6be8.webp"
+    },
+    "character/simchattorah-main": {
+      "bytes": 1866,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "ed443ae54eedc97a9dbde939067826e72c0af5e9a4cf57a621631aa79836130b.webp"
     },
     "character/skier": {
       "bytes": 2456,
@@ -588,17 +714,47 @@
       "frames": 60,
       "path": "0c71f9ec59fd4adc22397bb4829dcb35a326c5fe4f3ccea67e23ef7bb6025a6f.webp"
     },
+    "character/stone-note": {
+      "bytes": 2458,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "26eda5d956aee2f47fa6013b4180f2175b5fad4eeb34869e4befda9265800753.webp"
+    },
+    "character/streetcar": {
+      "bytes": 2018,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "c4227603a5770e0662db8c1b8c51ed75b16456546169d4d3841d20083a257805.webp"
+    },
     "character/sufganiyah": {
       "bytes": 768,
       "frameMs": 132,
       "frames": 60,
       "path": "2891740aa29642459b050b8c9ba7408c55242b0b2a79275d4d7565601832cf5c.webp"
     },
+    "character/sukkot-main": {
+      "bytes": 708,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "8fa78f4d7df67529fdb3472788d73b9298482347c2aa672871ad31f88a858f3d.webp"
+    },
     "character/tallit": {
       "bytes": 1576,
       "frameMs": 132,
       "frames": 60,
       "path": "e95a001f816f6087b45e8a57e7df1f0bdef8bb0a068b70c0c4d1ec2fa0903c18.webp"
+    },
+    "character/tishabav-main": {
+      "bytes": 548,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "1011bb3088511ac7902fa56826aef7e2e89946f7446a0498760945053f6d8975.webp"
+    },
+    "character/torah-flags": {
+      "bytes": 2778,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "f37811173acfd0a1646dfef34105fa14781d48077cfa8ae7f6432e05f5a0c31b.webp"
     },
     "character/tractor": {
       "bytes": 1170,
@@ -624,11 +780,29 @@
       "frames": 60,
       "path": "c9092fd522635c76b57ae4c5d277d41ec0f3078d6caa59ac04637a45722afdf0.webp"
     },
+    "character/tu-dove": {
+      "bytes": 1806,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "ddd0c31f8f69628d9ee58e83bd49f9ed29fc79e47221f3d8e78b908a47d3e0a9.webp"
+    },
+    "character/tuav-main": {
+      "bytes": 896,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "d14b3f620797927ad60ac96be8bd24632c4d0708a034124b2cf866bc3321c111.webp"
+    },
     "character/ufo": {
       "bytes": 3274,
       "frameMs": 132,
       "frames": 60,
       "path": "5b76c4b1c5f01a62392f9283a6559a838cd2c912072360ffa1d0ae8e13226163.webp"
+    },
+    "character/vine-dance": {
+      "bytes": 3026,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "2eece8030a6361d6d3f9840a9cbc0de9222b17deaae13432506f2b871079c82b.webp"
     },
     "character/wagon": {
       "bytes": 1056,
@@ -654,11 +828,29 @@
       "frames": 60,
       "path": "9f8c10a3913dfa1750308dde2c528ab9547ca126904d5e2616fcd9302cab086f.webp"
     },
+    "character/white-wings": {
+      "bytes": 1838,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "17424b0668ffe50b96f42a940da9717290afec0e703e707fb22603f1d4fdbe24.webp"
+    },
     "character/wine": {
       "bytes": 1492,
       "frameMs": 132,
       "frames": 60,
       "path": "c447fa7865bb3080fbd78a8ca67a1b6191cc7eccb93dffbea91176d3785f0042.webp"
+    },
+    "character/yk-tallit": {
+      "bytes": 3252,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "d55b02695288d87f6fc98d9e9ed826104e4b7be14b52c67e8d1b712d5693af33.webp"
+    },
+    "character/yomkippur-main": {
+      "bytes": 1184,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "f7b883fdd4583101ee33120afc4410f9dcbdfc9166f2bee532a1f62b07aa11e3.webp"
     },
     "event/hanukkah": {
       "bytes": 9113,
@@ -744,6 +936,10 @@
       "bytes": 32663,
       "path": "ec0080a5fac648c2cdad3d7cd5799362a054ea7c5c4b5e7ee390b1c793e3fdb7.gif"
     },
+    "file/holiday_roshhashanah.gif": {
+      "bytes": 9588,
+      "path": "53626c57f7a225fbed6665a42d4d8ab175911b732f91299c02a96f64711b3571.gif"
+    },
     "file/holiday_shabbat.gif": {
       "bytes": 79926,
       "path": "ea884595e991220291114d2d994f71c4b0e738a7aecc5c382d337dd0084c9e69.gif"
@@ -752,9 +948,33 @@
       "bytes": 389736,
       "path": "0379807b9b0d7c2bcabca951fe708a27af9f924caa2830627d7a20636deef88a.gif"
     },
+    "file/holiday_shemini.gif": {
+      "bytes": 73551,
+      "path": "8d72bb53d9a9ce24e82bc5bb90f7f7a22b1d889cb48914a4c34ce74846daca21.gif"
+    },
+    "file/holiday_simchattorah.gif": {
+      "bytes": 51989,
+      "path": "10a05835018ad034204a1c178f624d2f65f07077dabf264959912f0006a1ce3e.gif"
+    },
+    "file/holiday_sukkot.gif": {
+      "bytes": 7810,
+      "path": "eab575bdaa0680b015fdc2389e2b4eb4a7ae986e017bd9c0f9b7d25ae03b77fb.gif"
+    },
+    "file/holiday_tishabav.gif": {
+      "bytes": 113904,
+      "path": "695b97877c72d63937152000a355575448951a56d2c8949d6bd1df290bf33a51.gif"
+    },
     "file/holiday_tu_bishvat.gif": {
       "bytes": 12016,
       "path": "f269d4de255e32c0dec3dd7b96f416f6ee69cc2972607d980e89a2c126e575f8.gif"
+    },
+    "file/holiday_tuav.gif": {
+      "bytes": 11022,
+      "path": "13283eca54b048d89415d1a6e278f29b399ce6d931facc280bef9535ba4ed33f.gif"
+    },
+    "file/holiday_yomkippur.gif": {
+      "bytes": 13394,
+      "path": "7abc92d4d982fde1e1d1715cfc455d5990d06c0805bc907262c498a87d9f8f3e.gif"
     },
     "file/mona_lisa.gif": {
       "bytes": 12382,
@@ -783,6 +1003,10 @@
     "file/special_family_day.gif": {
       "bytes": 126494,
       "path": "b903442ce256aaf489a72a3a6e19d2f28c0c035e3aaa14dcebec11c7c6810389.gif"
+    },
+    "file/special_labour_day.gif": {
+      "bytes": 48581,
+      "path": "8c1cca1dc4aad262b298e8d8b6361dc90e65b0a248438d4c88190221bd788d50.gif"
     },
     "file/special_maple_mischief.gif": {
       "bytes": 50922,
