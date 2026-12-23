@@ -42,6 +42,12 @@
       "frames": 60,
       "path": "17471b451e12a6d98626a3ed671ecbd6d4244d223364581c27f99e61d2e24846.webp"
     },
+    "character/boxing-main": {
+      "bytes": 1102,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "41342a49e73d656acb901fbf66123cb77ffe91e1e6d8b44f9d7d35ce0a4759a7.webp"
+    },
     "character/bunny": {
       "bytes": 1744,
       "frameMs": 132,
@@ -120,6 +126,12 @@
       "frames": 60,
       "path": "819369479d1d148ece235162cb2d28455e795734530bef5915d48f549cf8830c.webp"
     },
+    "character/david-harp": {
+      "bytes": 1580,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "a32285f78f3c553ff0142e3c9f1d78436840c2cbb158d4eff79be80de0ad3c7e.webp"
+    },
     "character/disco": {
       "bytes": 1156,
       "frameMs": 132,
@@ -155,6 +167,12 @@
       "frameMs": 132,
       "frames": 60,
       "path": "e438374417972e89f905d9ad0e62293c7bcf10f09565076595076aac1999ef22.webp"
+    },
+    "character/falafel": {
+      "bytes": 1980,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "39c204755111223b786003b3256e8fa47f4445ac09d969487c44f8a15cbd520f.webp"
     },
     "character/family-bears": {
       "bytes": 3598,
@@ -324,11 +342,53 @@
       "frames": 60,
       "path": "4ddd736765fae290f10c171d22c918001bb1712a3c076ad1f183df5e76c3075b.webp"
     },
+    "character/hora": {
+      "bytes": 2732,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "154a1bb65a1f14a707d100d898c9b740809f958a3219125b14afe3aeb16d1759.webp"
+    },
+    "character/iceglide": {
+      "bytes": 3116,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "55e5fe07f51a4413f08e913bff9da755ed8410486f76ec0d7ceee69cbaecdefe.webp"
+    },
+    "character/israel-jets": {
+      "bytes": 732,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "2ab91578592366cdb9a5225fb51387c65de11e83ce29e3af1c6da3cfcac4e8e4.webp"
+    },
+    "character/israel-main": {
+      "bytes": 2302,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "29bc0dc72c8058488900dd2453f511b004903c4a170f5538777e2998688b07d6.webp"
+    },
+    "character/jerusalem-main": {
+      "bytes": 784,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "8c5a77fc8d8153c0e231789112fa30dfb0683a4ac1e283fd90fd9d6e7418bd50.webp"
+    },
+    "character/jerusalem-swifts": {
+      "bytes": 1388,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "6a3774f2dde98da4ba70aa71cbdb50405b72e67ef3dd267549c59f27c0b8400a.webp"
+    },
     "character/kiddush": {
       "bytes": 706,
       "frameMs": 132,
       "frames": 60,
       "path": "0fb2f8bbed735fe1186f77ba23d567c47e306b4ea126bab4034a1ddb09cde73e.webp"
+    },
+    "character/kotel-note": {
+      "bytes": 1722,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "6744a5e606bab65c3e8d5f1b3496e4c6c7077c47251b4b59c57c6276e065b4af.webp"
     },
     "character/lag-wagon": {
       "bytes": 2966,
@@ -414,6 +474,12 @@
       "frames": 60,
       "path": "06a30c45f198b606c9463c85016d0789cd3f29d23ef3c53498efdc3c14f6dd87.webp"
     },
+    "character/olive-dove": {
+      "bytes": 2642,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "7f1a0431527c2e42ca48d0d0312b09b20a1c8f863e5e14babb308f5dbc99b1b0.webp"
+    },
     "character/open-torah": {
       "bytes": 1286,
       "frameMs": 132,
@@ -431,6 +497,12 @@
       "frameMs": 132,
       "frames": 60,
       "path": "ff7448cca0ae34f9eac0f63bf7658aa88577bc5cd64f8254cc469bf6241a154c.webp"
+    },
+    "character/parcelcat": {
+      "bytes": 2646,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "725a9fa3db18d5b7ecc3b650660903cb7209b8ca5b3b20d81cab12e9d3420ded.webp"
     },
     "character/passover-basket": {
       "bytes": 6752,
@@ -527,6 +599,18 @@
       "frameMs": 132,
       "frames": 60,
       "path": "14fcd6c8b5dfe819781519a467da08fd710300c6b8d198986153c721a5f1ffca.webp"
+    },
+    "character/pennants": {
+      "bytes": 1468,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "4c7c7ac4589604c79a64db09a5056cb4fc759733bb0ab633dd05a48ef85a72af.webp"
+    },
+    "character/pinwheels": {
+      "bytes": 3174,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "004eccc15e813ac05fea68de9855f2dbab9638748f45ac217df9cf9a5ec32e1e.webp"
     },
     "character/plane": {
       "bytes": 2620,
@@ -636,6 +720,12 @@
       "frames": 60,
       "path": "9c3f56c2e773b4ca38f99660f404b26edc3ee811e3059b35142ae0d2d69cd7f2.webp"
     },
+    "character/seven-branches": {
+      "bytes": 1084,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "701a360d3698be33beeb6e7b5832420633774d9767a67ce7d82ac3666e028168.webp"
+    },
     "character/shabbat-main": {
       "bytes": 488,
       "frameMs": 132,
@@ -708,6 +798,12 @@
       "frames": 60,
       "path": "4a66bd981dc965a7f2afddb19042522603becfe5af63654c1ffc388c3f13dd2c.webp"
     },
+    "character/snowboarder": {
+      "bytes": 3254,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "ee09176fb616b68e5d6cb356611831bac73a1889733173e4e63b3f3f243e826d.webp"
+    },
     "character/sports-car": {
       "bytes": 1380,
       "frameMs": 132,
@@ -749,6 +845,12 @@
       "frameMs": 132,
       "frames": 60,
       "path": "1011bb3088511ac7902fa56826aef7e2e89946f7446a0498760945053f6d8975.webp"
+    },
+    "character/toboggan": {
+      "bytes": 1420,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "03427b1b16e6955e12df88126acf35e9d0dd5471c3d87c86f9bcd0bb0796fe39.webp"
     },
     "character/torah-flags": {
       "bytes": 2778,
@@ -972,9 +1074,45 @@
       "bytes": 11022,
       "path": "13283eca54b048d89415d1a6e278f29b399ce6d931facc280bef9535ba4ed33f.gif"
     },
+    "file/holiday_yomhaatzmaut_atlas.gif": {
+      "bytes": 26059,
+      "path": "8dc8d0d890795d7dacb00b6f70096f9549b4a81b9568b8b05673458e38fae11f.gif"
+    },
+    "file/holiday_yomhaatzmaut_flypast.gif": {
+      "bytes": 77128,
+      "path": "f91e1c31961bae95a4d39bf417d672cbcb9619ec86672a8d8ca5a973a885cfda.gif"
+    },
+    "file/holiday_yomhaatzmaut_lights.gif": {
+      "bytes": 42347,
+      "path": "739bf2913dcf4fb1f5390601733c839312ae3227cb0fd694518249bb485fc7dc.gif"
+    },
+    "file/holiday_yomhaatzmaut_lookout.gif": {
+      "bytes": 13335,
+      "path": "6dad7445c5c74a1f949648cd43ac4e47fb45dea2026e461b194fcbc589452053.gif"
+    },
+    "file/holiday_yomhashoah.gif": {
+      "bytes": 101645,
+      "path": "e3de3180d6bbb25b94c289bbd2966e07c2f3045f537fc4cd7cc544297ffe5cbf.gif"
+    },
+    "file/holiday_yomhazikaron.gif": {
+      "bytes": 22283,
+      "path": "253b5bda0cb1a2eab7ff3e8c4126ccb3036935954e621fe464082c8a6d23bfca.gif"
+    },
     "file/holiday_yomkippur.gif": {
       "bytes": 13394,
       "path": "7abc92d4d982fde1e1d1715cfc455d5990d06c0805bc907262c498a87d9f8f3e.gif"
+    },
+    "file/holiday_yomyerushalayim_city.gif": {
+      "bytes": 45318,
+      "path": "cd83e25b052270e7fcbdea080d710ec062e378a351c8f64d13f6c4b20980c456.gif"
+    },
+    "file/holiday_yomyerushalayim_plaza.gif": {
+      "bytes": 48628,
+      "path": "4c45d69405481e31fa3e28f6cd8ed1888e73bd3246654c4ea7d5df704ef5a342.gif"
+    },
+    "file/koi_pond.gif": {
+      "bytes": 274932,
+      "path": "2795a11354ef85be42ef1a536889fdccd69e24de78140f462eb0b14db569ae50.gif"
     },
     "file/mona_lisa.gif": {
       "bytes": 12382,
@@ -995,6 +1133,10 @@
     "file/palm_boulevard.gif": {
       "bytes": 49995,
       "path": "c6715db9b3275680acf087315ff064b4bf83f2d78f81990a32ebb9be52d5c7e1.gif"
+    },
+    "file/special_boxing.gif": {
+      "bytes": 76823,
+      "path": "d9443a22d2b4658fdafec9bd8a943a91f96144c6ee6ac2e57667303f2912d497.gif"
     },
     "file/special_canada_day.gif": {
       "bytes": 56897,
