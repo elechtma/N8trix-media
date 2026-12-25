@@ -48,6 +48,12 @@
       "frames": 60,
       "path": "41342a49e73d656acb901fbf66123cb77ffe91e1e6d8b44f9d7d35ce0a4759a7.webp"
     },
+    "character/bugle": {
+      "bytes": 1150,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "e6e2578f7b662001406d210dfcfb63ed391be0ecab1eb931e79ae3202e1fa2ee.webp"
+    },
     "character/bunny": {
       "bytes": 1744,
       "frameMs": 132,
@@ -113,6 +119,12 @@
       "frameMs": 132,
       "frames": 60,
       "path": "a5d24cc3a1853982dbce22be31f3103f9535ae80d6136fc2893b949dc5ea0cd5.webp"
+    },
+    "character/chipmunk": {
+      "bytes": 2860,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "ff3a1053d62840f004d274123bbb582d533bf65ebacb1681ae8e8691e639e039.webp"
     },
     "character/closed-torah": {
       "bytes": 1224,
@@ -336,6 +348,12 @@
       "frames": 60,
       "path": "a0657d046235d739a5554c314b14c2804370e0978ff31f27951d725de939a16c.webp"
     },
+    "character/harvest-wagon": {
+      "bytes": 2806,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "3628d933f1ef92d8307f0823cc2f25ca7237284646b6c050bda1cebde26952fd.webp"
+    },
     "character/hockey": {
       "bytes": 3022,
       "frameMs": 132,
@@ -401,6 +419,12 @@
       "frameMs": 132,
       "frames": 60,
       "path": "c4d6c3af11b7488b471a9131e2c32675417ef04f315d90f282e9e466efb1a944.webp"
+    },
+    "character/leaf-pile": {
+      "bytes": 4340,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "f807ee0ca6d6803c3176a0aa64f1aee83a0fdf14dff6ec0f7461c22cecf36c70.webp"
     },
     "character/loon": {
       "bytes": 2686,
@@ -630,6 +654,18 @@
       "frames": 60,
       "path": "a82873002fad6a75a482c42b3cc275e7327e7df692a7bd442b54bdc12d70753f.webp"
     },
+    "character/poppy-field": {
+      "bytes": 1560,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "9bd644f18daf096d4265d9bea83a9aea6436f8fa1997602fc7dbf62e2957a6ba.webp"
+    },
+    "character/pumpkin-pie": {
+      "bytes": 936,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "97c61e067a574e0c1281a6f246355120bf29e74fcfca3b7aae855768f74ca99f.webp"
+    },
     "character/purim-jester": {
       "bytes": 2482,
       "frameMs": 132,
@@ -659,6 +695,12 @@
       "frameMs": 132,
       "frames": 60,
       "path": "1b90021bfee2d8528aab6027eaabfba06ba478f25171d1cadfa974cb1a9a4e3e.webp"
+    },
+    "character/remembrance-main": {
+      "bytes": 836,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "0c8c621a3c83cee3885e7a970ff1e85e9316dcd6997df9f2662d41813272a5f1.webp"
     },
     "character/rex": {
       "bytes": 1856,
@@ -804,11 +846,23 @@
       "frames": 60,
       "path": "ee09176fb616b68e5d6cb356611831bac73a1889733173e4e63b3f3f243e826d.webp"
     },
+    "character/sparklers": {
+      "bytes": 5250,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "d3aecc9bba15be89f5fe79e2ac59ba23ad7c52fbb70e2688d7dfe7c6171be3d6.webp"
+    },
     "character/sports-car": {
       "bytes": 1380,
       "frameMs": 132,
       "frames": 60,
       "path": "0c71f9ec59fd4adc22397bb4829dcb35a326c5fe4f3ccea67e23ef7bb6025a6f.webp"
+    },
+    "character/spring-canoe": {
+      "bytes": 2556,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "240a3469eda6681c1c4f85601428c092cf6ff3db1db6021fa9781ca9912fbffa.webp"
     },
     "character/stone-note": {
       "bytes": 2458,
@@ -839,6 +893,12 @@
       "frameMs": 132,
       "frames": 60,
       "path": "e95a001f816f6087b45e8a57e7df1f0bdef8bb0a068b70c0c4d1ec2fa0903c18.webp"
+    },
+    "character/thanksgiving-main": {
+      "bytes": 1196,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "cdc3578700de8c7474a8e9df23986d2668fb304744721e07e72965ea23848c9a.webp"
     },
     "character/tishabav-main": {
       "bytes": 548,
@@ -876,6 +936,12 @@
       "frames": 60,
       "path": "a5e6248ff50078f80f0aa63cf538aa52e25afa97bd08db8b9c022f9a8dd90844.webp"
     },
+    "character/trillium": {
+      "bytes": 2972,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "e700a032a77d123afaf7a2fa9c6297de009aa3a3167f7e038214bad04b0e3b53.webp"
+    },
     "character/tu-bishvat-main": {
       "bytes": 2540,
       "frameMs": 132,
@@ -899,6 +965,12 @@
       "frameMs": 132,
       "frames": 60,
       "path": "7ed9f063450c31de0c753ea6962349f60b0a57097f3f1ca8352e9fafaaaea53d.webp"
+    },
+    "character/victoria-main": {
+      "bytes": 1166,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "5f1ab899ac9a3ad9810d17e0e651c525147dbf6c0f889c90af44b047ed38aab2.webp"
     },
     "character/vine-dance": {
       "bytes": 3026,
@@ -941,6 +1013,12 @@
       "frameMs": 132,
       "frames": 60,
       "path": "c447fa7865bb3080fbd78a8ca67a1b6191cc7eccb93dffbea91176d3785f0042.webp"
+    },
+    "character/wreath": {
+      "bytes": 1144,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "10e04a4eee9dd1448d5b1465e801aaebdc48916ddbd0f487e59e742c9d54744c.webp"
     },
     "character/yk-tallit": {
       "bytes": 3252,
@@ -1154,9 +1232,21 @@
       "bytes": 50922,
       "path": "2ac3e8782bafae0f38898b7571056b84c227cf82f187c0e07f956e8d9e35feee.gif"
     },
+    "file/special_remembrance.gif": {
+      "bytes": 14462,
+      "path": "9f364db9e2c98ff2d518b3b0947c29b95658de0e1a40848c1b8d907dba6e2916.gif"
+    },
+    "file/special_thanksgiving.gif": {
+      "bytes": 39874,
+      "path": "becf36c0b6322b3c3f8c83404dc3b9c8f7b6fe211dc674baed13da613f9709fd.gif"
+    },
     "file/special_the_one_timer.gif": {
       "bytes": 55740,
       "path": "adac62c15d9c004946de033a4edba225b001d08e8a1c5d431dac072c639ceff2.gif"
+    },
+    "file/special_victoria.gif": {
+      "bytes": 31085,
+      "path": "282ed990481854cfcffb68cd08408270c5589f7ca2cdd68d690e221c4afc86f4.gif"
     },
     "file/waterfall.gif": {
       "bytes": 236697,
