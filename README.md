@@ -9,8 +9,18 @@ N8trix builds on [DigiFrame by Manohar C](https://github.com/manoharc07/DigiFram
 
 ## Optional calendar artwork
 
-The two v10 downloads under `docs/packs/v10/` are generated from the verified panel files. They are separate from the preview catalogue. Canadian holidays have 15 files including Family Day. The Jewish pack has 37. The clock can show greetings without either download. The browser checks the selected group and the clock verifies each eligible file against the firmware catalogue before replacing it. No firmware is included.
+The three downloads in **docs/packs/v12/** match the media v12 firmware catalogue. Each calendar is optional. The clock can display greetings even if the transfer is interrupted.
 
-### Holiday GIFs from 1.5.58 onward
+| Calendar | Files | Includes |
+| --- | ---: | --- |
+| Canadian holidays | 15 | Family Day through Boxing Day |
+| Seasonal celebrations | 6 | Valentine’s Day, St. Patrick’s Day and Halloween |
+| Jewish holidays | 37 | Hebcal holidays and Shabbat |
 
-From 1.5.59, adding a calendar automatically starts artwork setup. The clock keeps the next 45 days of holiday GIFs locally when space permits. **Keep local** saves a favourite year-round. On 1.5.58 the 45-day schedule is optional. Both versions download individual holiday GIFs from the same immutable URLs under `v1/` as the dashboards. The filename contains only the firmware-pinned SHA-256 digest and the .gif suffix. The clock checks HTTPS certificates, file size and digest before playback. Keep old versions available for older firmware. Publish and verify these files and both packs before distributing the matching firmware. The 16 character files and Shabbat remain local. Hanukkah uses a firmware renderer with a separate night-eight preview.
+Enable a calendar during setup or in **Settings → Connections**. Choose individual days in **Calendar**. The browser checks the pack version and group. The clock verifies each file before installing it. The v10 packs remain available for older firmware.
+
+### Smart holiday GIF storage
+
+The clock stores character artwork locally. Across all three packs, 19 character files and the Shabbat GIF stay on the clock. The other 38 GIFs follow a rolling 45-day schedule when space permits. Choose **Keep local** to save a favourite year-round. **Show on clock** can also fetch an online GIF into temporary memory. Hanukkah uses a firmware renderer with a separate night-eight preview.
+
+The clock and dashboards use the same immutable GIF URLs under **v1/**. The clock checks the HTTPS certificate, file size and SHA-256 digest before playback. Retain the older hashed files and packs when adding a new version.

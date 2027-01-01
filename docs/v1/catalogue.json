@@ -145,10 +145,10 @@
       "path": "a32285f78f3c553ff0142e3c9f1d78436840c2cbb158d4eff79be80de0ad3c7e.webp"
     },
     "character/disco": {
-      "bytes": 1156,
+      "bytes": 2274,
       "frameMs": 132,
       "frames": 60,
-      "path": "f4e211636d2c4a2d8739de03a8f69425767cdad823be0827a77e83bfa2b55ca5.webp"
+      "path": "034edb97b6ceafa8cce4f3fda46073cc3068df6e5082d36144b531dc7a7297be.webp"
     },
     "character/dreidel": {
       "bytes": 654,
@@ -318,6 +318,36 @@
       "frames": 60,
       "path": "96d47b615670819cea58dcf510fe6931e0040a5ca262772fda9db5b995eaaa8d.webp"
     },
+    "character/halloween-dancing": {
+      "bytes": 2194,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "63b9452378b3239080557a4c4dd9c1c63e01f49eb1335e39ab7126c331fe023a.webp"
+    },
+    "character/halloween-ghost": {
+      "bytes": 1704,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "08a21f87c7a8a9b5e98e50f2b23737eabdeedbb7edaa4834566481f92c1925d0.webp"
+    },
+    "character/halloween-kitten": {
+      "bytes": 2676,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "3a5a9d2c54f8edac35fe93fe5cd09a99f6460344f997be5dc396835e1f035169.webp"
+    },
+    "character/halloween-main": {
+      "bytes": 728,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "517f4ab7139f308cf4654660789c6225288a557afe3c5345790f8c4d4bff46b3.webp"
+    },
+    "character/halloween-nightflight": {
+      "bytes": 2266,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "759a2836aeb4d20953f442fa03c0b4683b09292b17b33f12761eb9ca180bd595.webp"
+    },
     "character/hamantaschen": {
       "bytes": 2056,
       "frameMs": 132,
@@ -481,22 +511,28 @@
       "path": "bb3c99c11e04389964dab7bd4db45aafa6615247a0c5751cbb6d73bb40a940b0.webp"
     },
     "character/new-year-hat": {
-      "bytes": 954,
+      "bytes": 1602,
       "frameMs": 132,
       "frames": 60,
-      "path": "bc0d4789d5276aa0c5037512c7a8ce211d75f8a45c32c0ede8eca6363ee8151c.webp"
+      "path": "e66fb7390346faa440a36ce3b0aae632089052d85b2b290fb2622b7c552c05ea.webp"
     },
     "character/new-year-horn": {
-      "bytes": 834,
+      "bytes": 1138,
       "frameMs": 132,
       "frames": 60,
-      "path": "3aaef10b0c29d2fd27337f9404f55adfb3196a491f46304c6c891ddaf35b8449.webp"
+      "path": "d82ecd33b625e2f4c92aae5698259992458bb39969f237fb365d551ed95868dc.webp"
     },
     "character/new-year-main": {
-      "bytes": 1510,
+      "bytes": 1698,
       "frameMs": 132,
       "frames": 60,
-      "path": "06a30c45f198b606c9463c85016d0789cd3f29d23ef3c53498efdc3c14f6dd87.webp"
+      "path": "90c938ba6490971a0dc2ac11344445a274d4dd6a15e1001da9f0c9a5cabd883d.webp"
+    },
+    "character/new-year-penguin": {
+      "bytes": 2184,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "cc124dba1d0b12a018c02181bf0d2e0bffe2dcd06aa25e2b7a5b7f5e5bb22778.webp"
     },
     "character/olive-dove": {
       "bytes": 2642,
@@ -618,6 +654,36 @@
       "frames": 60,
       "path": "10dbd1682cd350586194cdb47275f8c0cfa315886b6917f50ac740beabd1cb57.webp"
     },
+    "character/patrick-fiddle": {
+      "bytes": 2084,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "6676d6af8cfbc63c21190bb85783e4bc84fcd8c10824fa336191f70fc641df07.webp"
+    },
+    "character/patrick-jackpot": {
+      "bytes": 1340,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "4b634b044b00d32f9ec30630e52ebd8d3a3490637c2319d3b9468f117adec264.webp"
+    },
+    "character/patrick-jig": {
+      "bytes": 1900,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "a3c7a7149943fb5a04fda691e8db35cd6b0f96d89109b74f7c71cf46a2c793a7.webp"
+    },
+    "character/patrick-lamb": {
+      "bytes": 2196,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "59153c074915cbc7bae051aa92c4da5c3141e291ea49928cbd60102bf47820b8.webp"
+    },
+    "character/patrick-main": {
+      "bytes": 1380,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "c38f408566cbc74cfe6687a697065545c011957bc2379c9078736bc552bf4d91.webp"
+    },
     "character/penguin": {
       "bytes": 1544,
       "frameMs": 132,
@@ -649,10 +715,10 @@
       "path": "11c53ba78793a3d54ed7b74e5c0285abfa4e9ca55a6e11eca4d7f77cff07fcf1.webp"
     },
     "character/popper": {
-      "bytes": 1276,
+      "bytes": 1790,
       "frameMs": 132,
       "frames": 60,
-      "path": "a82873002fad6a75a482c42b3cc275e7327e7df692a7bd442b54bdc12d70753f.webp"
+      "path": "f29d5bc65ec0fd858ee6d1241ffa06b7463fab554555e959d8cd0ce3e16facd4.webp"
     },
     "character/poppy-field": {
       "bytes": 1560,
@@ -966,6 +1032,36 @@
       "frames": 60,
       "path": "7ed9f063450c31de0c753ea6962349f60b0a57097f3f1ca8352e9fafaaaea53d.webp"
     },
+    "character/valentine-chocolates": {
+      "bytes": 1258,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "f05be7a2e70c129152b14a1cd13889dec1d285695c80b805616c6860939e90a9.webp"
+    },
+    "character/valentine-cupid": {
+      "bytes": 4042,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "dcf7fe94a67dc04e1017ee695d41fc8f20f2674604f099001cc54662e8dd9098.webp"
+    },
+    "character/valentine-letter": {
+      "bytes": 1412,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "a6ff18cc7fd52a59e84a8c4a3f592a656a1b9faafe986c33b058b8c3c172b609.webp"
+    },
+    "character/valentine-main": {
+      "bytes": 1366,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "cc05e6ddae7666b0e56053fef527522ef42e0969b7db3fadaf791902d0a3fe8b.webp"
+    },
+    "character/valentine-swans": {
+      "bytes": 2428,
+      "frameMs": 132,
+      "frames": 60,
+      "path": "0131402b946b12e643201395f87be963fdf8a98a55199e5ec41b6656590ebd68.webp"
+    },
     "character/victoria-main": {
       "bytes": 1166,
       "frameMs": 132,
@@ -1032,17 +1128,25 @@
       "frames": 60,
       "path": "f7b883fdd4583101ee33120afc4410f9dcbdfc9166f2bee532a1f62b07aa11e3.webp"
     },
+    "event/custom": {
+      "bytes": 119507,
+      "path": "f9f4b4cebf11900cb9e6895d1264f5720af7918dad65b8b43db23d5bd8d2775e.gif"
+    },
+    "event/custom-party": {
+      "bytes": 33522,
+      "path": "893f2aff2d264bd5834a5fcbc763d0f8df3ce8a68c88b5ede3212b3da0aeb594.gif"
+    },
     "event/hanukkah": {
       "bytes": 41147,
       "path": "ca80f60bb6aca0320cc4b9916922f366668a15007833cdd7753415ba97b639ac.gif"
     },
     "event/newyear": {
-      "bytes": 41464,
-      "path": "0d4b4f4ea917d67007d64073f65796e65c0d1f3e26d47b901addd1d589330415.gif"
+      "bytes": 73283,
+      "path": "fcafaeff53fc140e084f21663df285c2d5ae5bb27d0f7a4e8b9e1fb3c784159a.gif"
     },
     "event/newyear-toronto": {
-      "bytes": 200366,
-      "path": "6fcd8110904ec23c7df67b81f24bd2a767c9722cb60464df6eba1c5cfe4bedc9.gif"
+      "bytes": 244714,
+      "path": "5362b26bc31933b5479757ecf70da79e6a926c974142548a9506ccacdf986011.gif"
     },
     "file/bubble_trouble.gif": {
       "bytes": 71163,
@@ -1211,6 +1315,18 @@
     "file/palm_boulevard.gif": {
       "bytes": 49995,
       "path": "c6715db9b3275680acf087315ff064b4bf83f2d78f81990a32ebb9be52d5c7e1.gif"
+    },
+    "file/seasonal_halloween.gif": {
+      "bytes": 29182,
+      "path": "e4dacab0193ae09362284ad0ad6b21222428b4f409f480a52f8d05116e62ce50.gif"
+    },
+    "file/seasonal_patrick.gif": {
+      "bytes": 21108,
+      "path": "6fb1ab45ff9277c96fe22ded79e8baf130ac3aa417e7f4c00dfa80ad32f310c4.gif"
+    },
+    "file/seasonal_valentine.gif": {
+      "bytes": 25007,
+      "path": "546f90fa309f3ebb8b72211ec7b045344246683141f0d0c25161f7848ce7cc2b.gif"
     },
     "file/special_boxing.gif": {
       "bytes": 76823,
